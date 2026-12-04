@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Praça</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{
-  --font:'Nunito',system-ui,-apple-system,Segoe UI,sans-serif;
+  --font:'Open Sans',system-ui,-apple-system,Segoe UI,sans-serif;
   /* Social: azul suave + coral, confortável */
   --s-bg:#F3F5FA; --s-primary:#4F6BD8; --s-primary-soft:#E8EDFC; --s-accent:#F28B6C;
   /* Lojas: azul/vermelho/amarelo de hipermercado */
@@ -514,6 +514,135 @@ body.auth footer.site .fcols,body.auth footer.site .fapp{display:none}
   .fcols{grid-template-columns:1fr}
   .shead h2{font-size:19px}
 }
+/* =====================================================================
+   TEMA HIPERMERCADO (v4): azul forte + vermelho + branco, visual limpo,
+   cantos menores, bordas finas em vez de sombras.
+   ===================================================================== */
+:root{
+  --m-blue:#1E5BC6; --m-blue-dark:#0D3C8C; --m-red:#E1000F; --m-yellow:#FFFFFF; --m-bg:#F4F5F7;
+  --s-bg:#F4F5F7; --s-primary:#1E5BC6; --s-primary-soft:#E9F0FC; --s-accent:#E1000F;
+  --text:#1D1D1F; --muted:#6E7380; --border:#E2E4E9; --green:#13866F;
+  --radius:10px; --shadow:0 1px 2px rgba(0,0,0,.05);
+  --soft-blue:#E9F0FC;
+}
+body{letter-spacing:-.1px}
+.h2,.shead h2,.atop h1,.banner h1,.commu h2{font-weight:800;letter-spacing:-.4px}
+/* topo */
+.topstrip{background:#F4F5F7;color:var(--muted);border-bottom:1px solid var(--border)}
+.topstrip button{color:var(--text)}
+.topstrip .a11y button{background:#fff;border:1px solid var(--border);color:var(--m-blue)}
+header{background:var(--m-blue)!important;color:#fff!important;box-shadow:none}
+.logo{color:#fff!important}
+.logo .mark{background:#fff!important;color:var(--m-blue)}
+.search{background:#fff!important;border:0!important;border-radius:8px!important}
+.search:focus-within{box-shadow:0 0 0 3px rgba(255,255,255,.35)}
+.search input{padding:12px 16px}
+.search button{background:#fff!important;color:var(--m-blue)!important;font-size:18px}
+.trend{color:rgba(255,255,255,.8)}
+.trend button{background:rgba(255,255,255,.14);color:#fff;border-radius:6px}
+.trend button:hover{background:rgba(255,255,255,.26)}
+.hbtn{color:#fff;border-radius:8px}
+.hbtn:hover{background:rgba(255,255,255,.12)}
+.hbtn small{color:rgba(255,255,255,.78)}
+.hcart{background:var(--m-red)}
+.hcart:hover{background:#C4000D}
+.hcart small{color:rgba(255,255,255,.85)}
+.hbtn .badge,.catbar .badge{background:var(--m-red);color:#fff;box-shadow:0 0 0 2px #fff}
+.hcart .badge{background:#fff;color:var(--m-red);box-shadow:none}
+.ubtn .av{box-shadow:0 0 0 2px #fff}
+/* corredores: barra branca */
+.catbar{background:#fff;color:var(--text);border-bottom:1px solid var(--border)}
+.catbar button{color:var(--text);font-weight:700}
+.catbar button:hover{background:var(--soft-blue);color:var(--m-blue)}
+.catbar button.on{border-bottom-color:var(--m-red);color:var(--m-blue)}
+.catbar .all{background:var(--m-blue-dark);color:#fff}
+.catbar .all:hover,.catbar .all.on{background:var(--m-blue);color:#fff}
+.hcart .ic{margin-right:6px}
+.catbar .hot{color:var(--m-red)}
+.mega{color:var(--text);border-top:3px solid var(--m-red);box-shadow:0 18px 30px rgba(0,0,0,.12)}
+.mega .mc{border-radius:8px}
+.mega .mc .e{background:var(--soft-blue)}
+/* genéricos */
+.card{border-radius:var(--radius);box-shadow:none}
+.btn{border-radius:8px;font-weight:700}
+.btn.yellow{background:#fff;color:var(--m-blue)}
+.btn.ghost{background:var(--soft-blue);color:var(--m-blue)}
+.chip{border-radius:8px}
+.chip.on{background:var(--m-blue);border-color:var(--m-blue)}
+.field{border-radius:8px}
+.role.loj,.vtag{background:#FFE5E7;color:var(--m-red)}
+.check:has(input:checked){border-color:var(--m-blue);background:var(--soft-blue)}
+.section-title .flash{background:var(--m-red);color:#fff}
+.pnav button.on .badge{background:#fff;color:var(--m-red)}
+.pnav button{border-radius:8px}
+.kpi.hl{background:var(--m-blue)}
+.seg{border-radius:10px}.seg button{border-radius:8px}
+.modal .box{border-radius:12px}
+/* banner */
+.banner{border-radius:12px;box-shadow:none}
+.banner h1 span{color:#fff;text-decoration:underline;text-decoration-color:var(--m-red);text-decoration-thickness:5px;text-underline-offset:6px}
+.banner .tag{background:var(--m-red);border-radius:4px}
+.banner .deal{border-radius:10px;box-shadow:0 10px 24px rgba(0,0,0,.15)}
+.banner .arr{color:var(--m-blue)}
+.s-blue{background:var(--m-blue)}
+.s-red{background:var(--m-red)}
+.s-red .tag{background:var(--m-blue-dark)}
+.s-red h1 span{text-decoration-color:#fff}
+.s-yellow{background:var(--soft-blue);color:var(--text)!important}
+.s-yellow h1 span{color:var(--m-blue)!important}
+.s-yellow .btn.blue{background:var(--m-blue)}
+.s-social{background:var(--m-blue-dark)}
+/* atalhos de corredor */
+.aisle .c{box-shadow:none;border:1px solid var(--border);background:#fff}
+.aisle:hover .c{border-color:var(--m-blue);background:var(--soft-blue)}
+/* card de produto */
+.pcard{border-radius:10px;border:1px solid var(--border)}
+.pcard:hover{box-shadow:0 6px 18px rgba(0,0,0,.08);border-color:#CFD6E4}
+.pcard .ptile{border-radius:6px;background:#F7F8FA!important}
+.pcard .off{background:var(--m-red);border-radius:4px;font-weight:800}
+.pcard .pstore{color:var(--muted);font-weight:600}
+.pcard .pname{font-weight:600;color:var(--text)}
+.pcard .pprice b{color:var(--text);font-weight:800;font-size:21px}
+.pcard .pprice.sale b{color:var(--m-red)}
+.pcard .share{box-shadow:none;border:1px solid var(--border)}
+.btn-add{border-radius:8px;background:var(--m-blue);font-weight:700}
+.btn-add:hover{background:var(--m-blue-dark)}
+.stepper{background:var(--soft-blue);border-radius:8px;color:var(--m-blue);font-weight:800;border:1px solid #C9D8F5}
+.stepper button{color:var(--m-blue)}
+.icon-btn{background:var(--soft-blue)}
+.sarrow{box-shadow:0 2px 10px rgba(0,0,0,.15)}
+.scard{border-radius:10px}
+.scard .ban{background:#F7F8FA!important}
+.ptag{border-radius:8px;background:#fff}
+.ptag .tile{background:#F7F8FA!important;border-radius:6px}
+.ptag .info .pp{color:var(--m-red)}
+/* seções */
+.sellcta{background:var(--soft-blue);border:1px solid #C9D8F5;border-radius:10px}
+.sellcta b{color:var(--m-blue-dark)}
+.commu{border-radius:12px}
+.commu .pv{border-radius:8px}
+.side .promo{background:var(--m-blue)}
+.afilter button{border-radius:8px}
+.afilter button.on{background:var(--soft-blue)}
+.atop select{border-radius:8px}
+.drawer .dh{background:var(--m-blue)}
+.drawer .df .btn.red{background:var(--m-red)}
+.progress i.on{background:var(--m-blue)}
+/* rodapé */
+.fapp{background:var(--m-blue);color:#fff}
+.fapp .btn.blue{background:#fff;color:var(--m-blue)}
+footer.site{background:#fff}
+footer.site .logo{color:var(--m-blue)!important}
+footer.site .logo .mark{background:var(--m-blue)!important;color:#fff}
+.paychips span{border-radius:6px}
+/* login */
+.authpitch h1 span{color:var(--m-blue)}
+.authpitch h1 em{color:var(--m-red)}
+body.auth header{background:var(--m-blue)!important}
+@media (max-width:760px){
+  .bottomnav{border-top:1px solid var(--border)}
+  .bottomnav button.on{color:var(--m-blue)}
+}
 </style>
 </head>
 <body class="mode-social">
@@ -838,7 +967,7 @@ function viewAuth(){
       <p>A Praça é uma rede social onde cada post pode virar compra — e qualquer comerciante pode abrir sua loja em minutos.</p>
       <div class="feat"><div class="ic" style="background:var(--s-primary-soft)">💬</div><div><b>Feed e mensagens</b><div class="muted">Compartilhe achados e converse com amigos e lojas.</div></div></div>
       <div class="feat"><div class="ic" style="background:#FFE9EA">🛒</div><div><b>Um carrinho, várias lojas</b><div class="muted">Compre do hortifruti, da padaria e do açougue de uma vez.</div></div></div>
-      <div class="feat"><div class="ic" style="background:#FFF4C2">🏪</div><div><b>Venda na Praça</b><div class="muted">Painel do lojista com pedidos, produtos e atendimento.</div></div></div>
+      <div class="feat"><div class="ic" style="background:#FFE5E7">🏪</div><div><b>Venda na Praça</b><div class="muted">Painel do lojista com pedidos, produtos e atendimento.</div></div></div>
     </section>
     <section class="card authbox">
       <div class="seg"><button class="${t==='login'?'on':''}" data-a="authTab" data-t="login">Entrar</button><button class="${t==='signup'?'on':''}" data-a="authTab" data-t="signup">Criar conta</button></div>
